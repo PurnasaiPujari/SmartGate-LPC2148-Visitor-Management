@@ -172,9 +172,10 @@ SmartGate-LPC2148/
 - Understood real-time visitor authentication and entry/exit management.
 
 ## Project Images:
-### Development setup:
+ ### Development setup:
 <img width="864" height="1152" alt="development setup" src="https://github.com/user-attachments/assets/0aad07d7-0ee5-4611-8ffa-43bae7acf76c" />
-### Hardware setup:
+
+ ### Hardware setup:
 <img width="1152" height="864" alt="hardware setup " src="https://github.com/user-attachments/assets/2aad243e-5e06-44a3-b058-7cd268652f07" />
 
 
