@@ -161,3 +161,21 @@ SmartGate-LPC2148/
 ├── README.md
 └── .gitignore
 ```
+## Learning Outcomes
+- Gained practical experience in Embedded C programming.
+- Understood LPC2148 microcontroller architecture and GPIO interfacing.
+- Learned to interface a 4×4 keypad and 16×2 LCD.
+- Gained hands-on experience with UART serial communication.
+- Learned RTC configuration and time management.
+- Improved skills in modular programming using .c and .h files.
+- Developed debugging and hardware simulation skills using Keil µVision and Proteus.
+- Understood real-time visitor authentication and entry/exit management.
+
+## Project Images:
+### Development setup:
+<img width="864" height="1152" alt="development setup" src="https://github.com/user-attachments/assets/0aad07d7-0ee5-4611-8ffa-43bae7acf76c" />
+### Hardware setup:
+<img width="1152" height="864" alt="hardware setup " src="https://github.com/user-attachments/assets/2aad243e-5e06-44a3-b058-7cd268652f07" />
+
+
+
