@@ -84,6 +84,13 @@ flowchart TB
     J --> K
     K --> L
 ```
+
+**Communication Configuration:**
+- UART Baud Rate: 9600
+- Data Format: 8N1
+- RTC Crystal: 32.768 kHz
+- LCD: 16x2 Character Display
+  
 ## Pin Configuration
 
 | Peripheral | LPC2148 Pin | Description |
@@ -100,12 +107,6 @@ flowchart TB
 | UART0 TXD | P0.0 | Serial Transmission |
 | UART0 RXD | P0.1 | Serial Reception |
 | RTC | RTCX1, RTCX2 | 32.768 kHz Crystal |
-
-**Communication Configuration:**
-- UART Baud Rate: 9600
-- Data Format: 8N1
-- RTC Crystal: 32.768 kHz
-- LCD: 16x2 Character Display
 ## Working Principle
 1. The visitor enters their ID using the 4×4 keypad.
 2. The LPC2148 validates the ID against authorized IDs stored in Flash memory.
@@ -161,6 +162,15 @@ SmartGate-LPC2148/
 ├── README.md
 └── .gitignore
 ```
+
+
+## Project Images:
+ ### Development setup:
+<img width="864" height="1152" alt="development setup" src="https://github.com/user-attachments/assets/0aad07d7-0ee5-4611-8ffa-43bae7acf76c" />
+
+ ### Hardware setup:
+<img width="1152" height="864" alt="hardware setup " src="https://github.com/user-attachments/assets/2aad243e-5e06-44a3-b058-7cd268652f07" />
+
 ## Learning Outcomes
 - Gained practical experience in Embedded C programming.
 - Understood LPC2148 microcontroller architecture and GPIO interfacing.
@@ -171,12 +181,27 @@ SmartGate-LPC2148/
 - Developed debugging and hardware simulation skills using Keil µVision and Proteus.
 - Understood real-time visitor authentication and entry/exit management.
 
-## Project Images:
- ### Development setup:
-<img width="864" height="1152" alt="development setup" src="https://github.com/user-attachments/assets/0aad07d7-0ee5-4611-8ffa-43bae7acf76c" />
+## Future scope:
 
- ### Hardware setup:
-<img width="1152" height="864" alt="hardware setup " src="https://github.com/user-attachments/assets/2aad243e-5e06-44a3-b058-7cd268652f07" />
+- **External EEPROM Integration:** Store authorized visitor IDs, credentials, visitor status, and transaction history persistently.
+- **Dynamic User Management:** Allow administrators to register or remove users and change passwords without reprogramming the microcontroller.
+- **Wi-Fi Connectivity:** Integrate ESP8266 for authenticated cloud-based user and configuration updates.
+- **Offline Synchronization:** Synchronize local EEPROM data with cloud records while supporting offline operation.
+- **Cloud Monitoring:** Provide dashboards for real-time occupancy monitoring and historical visitor reports.
+- **Enhanced Authentication:** Integrate RFID or individual credentials for stronger visitor identification.
+- **Network Time Synchronization:** Support authenticated network-based time synchronization.
+
+## Author
+
+**Purnasai**
+
+Embedded Systems Enthusiast | Aspiring Embedded Software Engineer
+
+- **GitHub:** [PurnasaiPujari](https://github.com/PurnasaiPujari)
+- **Project:** SmartGate – LPC2148 Visitor Management System
+
+*Passionate about embedded systems, microcontrollers, and developing real-world hardware-based solutions.* 
+
 
 
 
